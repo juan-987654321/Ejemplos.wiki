@@ -1,0 +1,54 @@
+<html>
+<head>
+	<title></title>
+</head>
+<body>
+
+<table border=2>
+  <tr>
+  	<td>Carnet</td>
+  	<td>Nombres</td>
+        <td>Apellidos</td>	
+        <td>Salario</td>
+
+
+  </tr>
+
+  <tr>
+  	<td>123</td>
+  	<td>Juan Carlos</td>	
+        <td>Saldarriaga</td>	
+        <td>1250000</td>
+  </tr>
+
+  <tr>
+  	<td>456</td>
+  	<td>Sara</td>
+	<td>Bermudes</td>	
+        <td>560000</td>
+  </tr>
+
+  <tr>
+  	<td>789</td>
+  	<td>Monica</td>
+        <td>Zapata</td>		
+        <td>1000000</td>
+  </tr>
+
+  <tr>
+  	<td>145</td>
+  	<td>Ana</td>	
+        <td>Lopez Lopez</td>	
+        <td>750000</td>
+  </tr>
+
+  <tr>
+  	<td>678</td>
+  	<td>Juan Diego</td>	
+        <td>Alvarez</td>	      
+        <td>800000</td>
+  </tr>
+
+</table>
+</body>
+</html>
